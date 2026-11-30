@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+
+# Secrets never enter the repo (Krypta governance rule 9).
+.env
+.env.*
+!.env.example
+
+# Local development Postgres cluster.
+packages/db/.pgdata/
+
+# Saídas dos testes de navegador.
+apps/web/scripts/.screenshots/
+
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+next-env.d.ts
+tsconfig.tsbuildinfo

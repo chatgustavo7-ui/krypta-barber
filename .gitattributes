@@ -1,0 +1,4 @@
+# Script que roda no servidor precisa chegar em LF, mesmo com checkout no
+# Windows: com CRLF o bash quebra logo no "set -euo pipefail" e o deploy morre
+# na linha 10 sem explicar o motivo.
+*.sh text eol=lf

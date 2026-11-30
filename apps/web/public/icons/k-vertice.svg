@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-labelledby="title desc">
+  <title id="title">Krypta — símbolo K-Vértice</title>
+  <desc id="desc">Símbolo K-Vértice em degradê ciano, três planos: haste vertical, diagonal ascendente e diagonal descendente. Versão para fundo escuro (Azul Meia-Noite / Carvão Profundo).</desc>
+  <defs>
+    <linearGradient id="kv-stem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5EEBFF" />
+      <stop offset="100%" stop-color="#00C2DE" />
+    </linearGradient>
+    <linearGradient id="kv-arm-up" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7FF1FF" />
+      <stop offset="55%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#0090B0" />
+    </linearGradient>
+    <linearGradient id="kv-arm-down" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#7FF1FF" />
+      <stop offset="55%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#0090B0" />
+    </linearGradient>
+  </defs>
+  <polygon points="4,3 7.4,3 7.4,21 4,21" fill="url(#kv-stem)" />
+  <polygon points="8.4,9.6 8.4,3.4 17.6,3.4 8.4,12.2" fill="url(#kv-arm-up)" />
+  <polygon points="8.4,14.4 8.4,20.6 17.6,20.6 8.4,11.8" fill="url(#kv-arm-down)" />
+</svg>
