@@ -68,6 +68,7 @@ async function oauthToken(body: Record<string, string>) {
       ...body,
     }),
     cache: "no-store",
+    signal: AbortSignal.timeout(8_000),
   });
 
   if (!response.ok) {
@@ -209,6 +210,7 @@ export async function createPixCharge(params: {
       },
     }),
     cache: "no-store",
+    signal: AbortSignal.timeout(8_000),
   });
 
   if (!response.ok) {
@@ -233,12 +235,14 @@ export async function createPixCharge(params: {
 
 /** Consulta um pagamento na conta do barbeiro. */
 export async function getPixPayment(tenantId: string, providerId: string) {
+  if (!/^[a-zA-Z0-9_-]{1,128}$/.test(providerId)) return null;
   const token = await accessTokenFor(tenantId);
   if (!token) return null;
 
-  const response = await fetch(`${API}/v1/payments/${providerId}`, {
+  const response = await fetch(`${API}/v1/payments/${encodeURIComponent(providerId)}`, {
     headers: { Authorization: `Bearer ${token}` },
     cache: "no-store",
+    signal: AbortSignal.timeout(8_000),
   });
   if (!response.ok) return null;
   return (await response.json()) as MpPayment;

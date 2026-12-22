@@ -87,7 +87,7 @@ export default async function CustomersPage({
           <Button
             variant={filtro === "sumidos" ? "outline" : "secondary"}
             size="sm"
-            render={<Link href={`/painel/clientes${search ? `?q=${search}` : ""}`} />}
+            render={<Link href={`/painel/clientes${search ? `?q=${encodeURIComponent(search)}` : ""}`} />}
             nativeButton={false}
           >
             Todos
@@ -98,7 +98,7 @@ export default async function CustomersPage({
             nativeButton={false}
             render={
               <Link
-                href={`/painel/clientes?filtro=sumidos${search ? `&q=${search}` : ""}`}
+                href={`/painel/clientes?filtro=sumidos${search ? `&q=${encodeURIComponent(search)}` : ""}`}
               />
             }
           >
