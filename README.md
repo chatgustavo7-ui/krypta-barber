@@ -1,3 +1,5 @@
+<img src=".github/assets/capa.png" alt="Krypta Barber: Agenda, clientes e Pix para barbearias." width="100%">
+
 # Krypta Barber
 
 **SaaS multi-tenant de gestão para barbearias** — agenda, ficha de clientes, agendamento online com sinal por Pix, relatórios de faturamento e pagamento em modelo marketplace via Mercado Pago. Instalável como app (PWA) no iPhone, Android e desktop, sem loja de aplicativos.
