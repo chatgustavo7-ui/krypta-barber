@@ -18,6 +18,7 @@ export const metadata: Metadata = { title: "Recebimentos" };
 const ERROS: Record<string, string> = {
   "autorizacao-incompleta": "O Mercado Pago não devolveu a autorização. Tente de novo.",
   "link-expirado": "O link de conexão venceu. Comece de novo, leva menos de um minuto.",
+  "outra-sessao": "Entre na conta da barbearia que iniciou a conexão e comece de novo.",
   "falha-na-conexao": "Não foi possível concluir a conexão com o Mercado Pago.",
 };
 

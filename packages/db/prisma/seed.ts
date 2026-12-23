@@ -20,6 +20,9 @@ const owner = new PrismaClient({
 });
 
 // Em produção o deploy passa uma senha gerada; "barbeiro123" é só conveniência local.
+if (process.env.NODE_ENV === "production" && !process.env.SEED_PASSWORD) {
+  throw new Error("Defina SEED_PASSWORD: a senha local é pública e não serve em produção.");
+}
 const DEMO_PASSWORD = process.env.SEED_PASSWORD ?? "barbeiro123";
 
 function at(daysFromToday: number, hour: number, minute = 0) {

@@ -37,12 +37,12 @@ const features = [
   {
     icon: CalendarCheck,
     title: "Agenda que não deixa furo",
-    body: "Cada profissional com a própria agenda, almoço, folga e bloqueio. O sistema não deixa marcar dois clientes na mesma cadeira no mesmo minuto.",
+    body: "Cada profissional com a própria agenda, dentro do horário da barbearia e da pausa de almoço. O sistema não deixa marcar dois clientes na mesma cadeira no mesmo minuto.",
   },
   {
     icon: Wallet,
     title: "Sinal por Pix, dinheiro na sua conta",
-    body: "Quem marca pela internet paga uma parte antes. Quem pagou, aparece. O Pix cai direto na sua conta do Mercado Pago — a Krypta não segura seu dinheiro em momento nenhum.",
+    body: "Quem marca pela internet paga uma parte antes. O Pix cai direto na sua conta do Mercado Pago — a Krypta não segura seu dinheiro em momento nenhum.",
     destaque: true,
   },
   {
@@ -63,8 +63,7 @@ const features = [
   {
     icon: MessageCircle,
     title: "WhatsApp a um toque",
-    body: "Lembrete e confirmação com a mensagem já escrita, do seu número. O envio automático entra em seguida.",
-    emBreve: true,
+    body: "O lembrete do horário já vem escrito e você envia do seu número. O envio automático vem em breve.",
   },
 ];
 
@@ -109,7 +108,7 @@ const perguntas = [
   },
   {
     q: "Funciona para mais de um profissional?",
-    a: "Sim. Cada um com a própria agenda, os próprios serviços e a própria comissão. O relatório mostra quanto cada cadeira rendeu.",
+    a: "Sim. Cada um com a própria agenda e o próprio percentual de comissão no cadastro. O relatório mostra quanto cada cadeira rendeu.",
   },
 ];
 
@@ -259,12 +258,12 @@ export default function LandingPage() {
             <div>
               <Kicker>Sinal</Kicker>
               <h2 className="font-display text-kr-strong mt-3.5 max-w-[26ch] text-[1.6rem] leading-[1.2] font-bold tracking-tight text-balance md:text-[2.3rem]">
-                Quem paga o sinal, aparece.
+                Com sinal pago, o cliente pensa duas vezes antes de faltar.
               </h2>
               <p className="text-kr-muted mt-3.5 max-w-[62ch] leading-[1.65]">
                 Marcar de graça é fácil demais — por isso o cliente esquece. Você escolhe
                 uma parte do valor, o cliente paga por Pix na hora de marcar e o horário
-                só fica preso depois que o dinheiro cai.
+                só é confirmado depois que o dinheiro cai.
               </p>
               <p className="text-kr-muted mt-4 max-w-[62ch] leading-[1.65]">
                 Não pagou dentro do prazo? O horário volta sozinho para a agenda e outra
@@ -341,13 +340,8 @@ export default function LandingPage() {
                   }`}
                 >
                   <feature.icon className="text-kr-accent size-5" strokeWidth={1.75} />
-                  <h3 className="font-display text-kr-strong mt-4 flex flex-wrap items-center gap-2 text-[1.06rem] font-bold">
+                  <h3 className="font-display text-kr-strong mt-4 text-[1.06rem] font-bold">
                     {feature.title}
-                    {feature.emBreve && (
-                      <span className="border-kr-rule text-kr-muted rounded-full border px-2.5 py-0.5 font-mono text-[0.68rem] tracking-[0.1em] uppercase">
-                        em breve
-                      </span>
-                    )}
                   </h3>
                   <p className="text-kr-muted mt-2.5 text-[0.93rem] leading-[1.65]">
                     {feature.body}
