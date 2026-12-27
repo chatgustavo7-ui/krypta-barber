@@ -29,5 +29,11 @@
     "esbuild@0.28.2": true,
     "unrs-resolver@1.12.2": true,
     "@embedded-postgres/windows-x64@18.4.0-beta.17": true
+  },
+  "overrides": {
+    "@prisma/config": {
+      "effect": "^3.22.1",
+      "deepmerge-ts": "^8.0.0"
+    }
   }
 }
